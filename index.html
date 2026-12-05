@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ruta de Fe</title>
+<meta name="description" content="Historias bíblicas, el libro El mapa de la fe inquebrantable y una guía gratuita de 7 días para encontrar tu propósito.">
+<meta property="og:title" content="Ruta de Fe · Historias, fe y propósito">
+<meta property="og:description" content="Historias bíblicas, el libro El mapa de la fe inquebrantable y una guía gratuita de 7 días.">
+<meta property="og:image" content="https://rutadefe.vercel.app/og.jpg">
+<meta property="og:url" content="https://rutadefe.vercel.app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sobrio, editorial, mucho blanco; como un portafolio de diseñador.
+   IDEA: la página de un autor: retrato en grises, una frase serif, y cada recurso presentado como un proyecto.
+   PICTURE: Jesús en blanco y negro fundiéndose con el blanco; mockups de libro, móvil y vídeo sobre bloques grises.
+   COLOUR+TYPE: blanco, negro #1f1f1f, grises; Outfit (sans geométrica, estilo artcore) en todo.
+   LAYOUT: hero dos columnas, fila de 4 datos, bandas alternas blanco/negro a todo el ancho con texto y mockup. */
+:root{color-scheme:only light;--bg:#fff;--ink:#141414;--soft:#8a8a8a;--line:#e6e6e6;--dark:#1f1f1f;--block:#efefef}
+html,html:root[data-theme]{color-scheme:only light;background:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.65 Outfit,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;font-weight:500;letter-spacing:-.02em;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,3.6vw,44px)}h2{font-size:clamp(26px,2.8vw,34px)}h3{font-size:15px;font-weight:700}
+a{color:inherit}
+p{margin:0}
+.wrap{max-width:1080px;margin:0 auto;padding:0 max(5vw,20px)}
+.soft{color:var(--soft)}
+.link{display:inline-flex;align-items:center;gap:6px;font-weight:500;font-size:14px;text-decoration:none;border-bottom:1px solid currentColor;padding:4px 0}
+.link:hover{opacity:.6}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 24px;border-radius:2px;font:500 14px Outfit,sans-serif;text-decoration:none;border:1px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer;transition:opacity .2s}
+.btn:hover{opacity:.8}.btn.out{background:transparent;color:var(--ink)}
+.stars{font-size:12px;letter-spacing:2px}
+:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s,transform .9s}.reveal.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:64px;gap:16px}
+.logo{font:700 22px Outfit,sans-serif;letter-spacing:-.03em;text-decoration:none}
+nav ul{display:flex;gap:clamp(14px,2.4vw,30px);list-style:none;margin:0;padding:0;font-size:13px;font-weight:400}
+nav ul a{text-decoration:none}nav ul a:hover{opacity:.55}
+@media(max-width:520px){nav ul li.x{display:none}}
+</style>
+<nav><div class="wrap">
+  <a class="logo" href="#inicio">rutadefe.</a>
+  <ul><li><a href="#libro">Libro</a></li><li class="x"><a href="#guia">Guía</a></li><li><a href="#videos">Videos</a></li><li><a href="#contacto">Contacto</a></li></ul>
+</div></nav>
+
+<style>
+.hero{text-align:center;padding-top:clamp(48px,9vh,110px)}
+.hero h1{font-size:clamp(34px,4.6vw,60px);font-weight:400;max-width:17ch;margin:0 auto}
+.hero h1 em{font-style:normal;font-weight:700}
+.hero .socials{margin-top:20px;font-size:13px;font-weight:500}
+.hero .socials a{text-decoration:none}.hero .socials a:hover{text-decoration:underline}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:center;align-items:center;margin-top:28px}
+.cena{display:block;width:100%;height:auto;margin-top:clamp(24px,5vh,60px);mix-blend-mode:multiply;animation:draw 1.8s ease both}
+@keyframes draw{from{opacity:0;clip-path:inset(0 50% 0 50%)}to{opacity:1;clip-path:inset(0 0 0 0)}}
+@media(max-width:600px){.cena{width:170%;max-width:none;margin-left:-35%}}
+</style>
+<header class="hero" id="inicio">
+  <div class="wrap">
+    <h1>Ruta de Fe cuenta historias bíblicas para ayudarte a encontrar <em>tu propósito</em>.</h1>
+    <div class="cta"><a class="btn" href="#libro">Conocer el libro</a><a class="link" href="https://www.youtube.com/watch?v=eWTXyt4nGK8">Ver la última historia →</a></div>
+    <p class="socials"><a href="https://www.youtube.com/@Rutadefe_stories">YouTube</a> — <a href="https://www.instagram.com/rutadefe_stories/">Instagram</a> — <a href="https://www.tiktok.com/@rutadefe_stories">TikTok</a> — <a href="https://es.pinterest.com/UnaRutadefeHaciaDios_/">Pinterest</a></p>
+  </div>
+  <img class="cena" src="cena.webp" alt="Dibujo en tinta de la Última Cena: Jesús en el centro con los doce discípulos a la mesa" width="1916" height="450">
+</header>
+
+<style>
+.feats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;padding-block:56px 80px}
+.feats svg{width:28px;height:28px;margin-bottom:12px;color:var(--ink)}
+.feats p{font-size:12.5px;color:var(--soft);margin-top:6px;line-height:1.6}
+@media(max-width:760px){.feats{grid-template-columns:1fr 1fr;padding-block:24px 60px}}
+</style>
+<section class="wrap feats reveal" aria-label="Resumen">
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h7a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4zM20 4h-5a2 2 0 0 0-2 2"/><path d="M20 4v14h-7"/></svg><h3>Libro digital</h3><p>El mapa de la fe inquebrantable: 9 capítulos y 57 páginas.</p></div>
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="5" width="16" height="15" rx="1"/><path d="M4 9h16M8 3v4M16 3v4"/></svg><h3>Guía de 7 días</h3><p>Lecturas, preguntas y acciones diarias. Gratis en PDF.</p></div>
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="13" rx="2"/><path d="M10 9l5 2.5-5 2.5z" fill="currentColor"/></svg><h3>Historias en video</h3><p>Relatos bíblicos narrados en YouTube, TikTok e Instagram.</p></div>
+  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="7" width="18" height="11" rx="3"/><path d="M8 11v3M6.5 12.5h3M15 12h.01M17 14h.01"/></svg><h3>Juego Palabra Viva</h3><p>Un juego bíblico de palabras para aprender jugando.</p></div>
+</section>
+
+<style>
+.band{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:520px}
+.band{border-top:1px solid var(--line)}
+.band.dark .art{background:#f4f4f4}
+.art{position:relative;overflow:hidden;display:grid;place-items:center;padding:48px 24px}
+.copy{display:flex;flex-direction:column;justify-content:center;gap:16px;padding:56px max(5vw,24px);max-width:540px}
+.copy .mark{font:400 30px Outfit,sans-serif;letter-spacing:.02em;line-height:1}
+.copy .mark small{display:block;font:400 11px Outfit,sans-serif;letter-spacing:.2em;margin-top:8px;opacity:.6}
+.copy p{font-size:13.5px}
+.row{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin-top:6px}
+@media(max-width:760px){.band{grid-template-columns:1fr;min-height:0}.band .art{min-height:360px}.band.flip .art{order:-1}}
+</style>
+
+<style>
+.slab{position:absolute;left:-10%;right:18%;top:22%;bottom:-20%;background:linear-gradient(135deg,#ececec,#c4c4c4);transform:skewY(-14deg);box-shadow:inset 0 30px 60px rgba(255,255,255,.35)}
+.slab::after{content:"";position:absolute;left:0;right:0;top:-34px;height:34px;background:linear-gradient(90deg,#efefef,#bdbdbd);transform:skewX(50deg);transform-origin:bottom}
+.book3d{position:relative;width:min(250px,56vw);aspect-ratio:5/8;transform:perspective(1100px) rotateY(-30deg) rotateX(18deg) rotateZ(6deg);transition:transform .8s}
+.book3d:hover{transform:perspective(1100px) rotateY(-14deg) rotateX(10deg) rotateZ(3deg)}
+.book3d .f{position:absolute;inset:0;background:linear-gradient(160deg,#2b2b2b,#0b0b0b);border-radius:3px 8px 8px 3px;color:#fff;padding:24px 20px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:inset 5px 0 0 rgba(255,255,255,.08),40px 50px 50px -20px rgba(0,0,0,.6)}
+.book3d .f img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit}
+.book3d .f small{font-size:9px;letter-spacing:.2em;color:#aaa}
+.book3d .f strong{font:400 24px/1.15 Outfit,sans-serif}
+.book3d .f i{display:block;width:34px;height:1px;background:#fff;margin-bottom:10px}
+.book3d .s{position:absolute;top:2px;bottom:2px;right:-14px;width:14px;background:repeating-linear-gradient(#f4f4f4 0 2px,#d6d6d6 2px 3px);transform:rotateY(70deg);transform-origin:left}
+</style>
+<section class="band dark" id="libro">
+  <div class="art reveal"><div class="slab"></div><div class="book3d"><div class="s"></div><div class="f"><img src="portada.webp" alt="Portada del libro El mapa de la fe inquebrantable" width="700" height="1120"></div></div></div>
+  <div class="copy reveal">
+    <div class="mark">FE<small>EL MAPA DE LA FE INQUEBRANTABLE</small></div>
+    <h2>Examina tu fe con honestidad y reconstrúyela con intención.</h2>
+    <p class="soft">Para quien sigue sirviendo, pero carga preguntas que no se atreve a poner en palabras. Nueve capítulos sobre la crisis, los pilares de la fe y una autoevaluación de 21 puntos para saber dónde estás.</p>
+    <p><span style="font:500 28px Outfit,sans-serif">3 US$</span> <span class="soft">· PDF en español</span></p>
+    <div class="row">
+      <a class="btn" data-buy href="https://paypal.me/Proteinacreativa/3USD">Comprar por 3 US$</a>
+      <a class="link" href="muestra-fe-inquebrantable.pdf">Leer 5 páginas gratis →</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.deliver{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.deliver [hidden]{display:none}
+.deliver .wrap{display:grid;grid-template-columns:minmax(0,.8fr) repeat(3,minmax(0,1fr));gap:28px;padding-block:44px}
+.deliver b{font:400 34px/1 Outfit,sans-serif;display:block;margin-bottom:10px;color:var(--soft)}
+.deliver p{font-size:13px}
+.deliver h3{font-size:15px}
+.mail{font-weight:500;overflow-wrap:anywhere}
+@media(max-width:760px){.deliver .wrap{grid-template-columns:1fr}}
+</style>
+<section class="deliver" id="comprar"><div class="wrap reveal">
+  <div><h2 style="font-size:22px">Cómo recibes el libro</h2><p class="soft" style="margin-top:8px" data-mode="auto" hidden>Entrega automática, al instante.</p><p class="soft" style="margin-top:8px" data-mode="manual">La entrega es manual, normalmente el mismo día.</p></div>
+  <div data-mode="auto" hidden><b>1</b><h3>Pulsa comprar</h3><p class="soft">3 US$ con PayPal o tarjeta, desde cualquier país.</p></div>
+  <div data-mode="auto" hidden><b>2</b><h3>Escribe tu correo y paga</h3><p class="soft">El pago se hace en una página segura que te pide el correo donde quieres el libro.</p></div>
+  <div data-mode="auto" hidden><b>3</b><h3>El PDF llega a tu correo</h3><p class="soft">Al confirmarse el pago recibes el enlace de descarga, sin esperas.</p></div>
+  <div data-mode="manual"><b>1</b><h3>Paga con PayPal</h3><p class="soft">3 US$ desde cualquier país.</p></div>
+  <div data-mode="manual"><b>2</b><h3>Envía tu comprobante</h3><p class="soft">Nombre, correo de entrega e ID de la transacción a <span class="mail">eduardotrab59@gmail.com</span></p><p style="margin-top:8px"><a class="link" href="mailto:eduardotrab59@gmail.com?subject=Ya%20pagu%C3%A9%20-%20El%20mapa%20de%20la%20fe%20inquebrantable&body=Nombre%3A%0ACorreo%20de%20entrega%3A%0AID%20de%20transacci%C3%B3n%3A">Ya pagué →</a></p></div>
+  <div data-mode="manual"><b>3</b><h3>Recibe tu PDF</h3><p class="soft">Lo envío a tu correo al verificar el pago.</p></div>
+</div></section>
+
+<style>
+.phone{width:min(240px,58vw);aspect-ratio:9/19;background:#111;border-radius:36px;padding:10px;box-shadow:0 40px 60px -25px rgba(0,0,0,.45),inset 0 0 0 2px #333;transform:rotate(4deg)}
+.screen{height:100%;background:#fff;color:#141414;border-radius:28px;overflow:hidden;padding:30px 16px 16px;display:flex;flex-direction:column;gap:10px;position:relative}
+.screen::before{content:"";position:absolute;top:8px;left:50%;transform:translateX(-50%);width:70px;height:18px;border-radius:10px;background:#111}
+.screen b{font:700 22px/1.15 Outfit,sans-serif}
+.screen .s{font-size:11px;color:#8a8a8a;line-height:1.4}
+.day{display:flex;justify-content:space-between;align-items:center;padding:9px 10px;border:1px solid #e6e6e6;border-radius:10px;font-size:11px;font-weight:500}
+.day.on{background:#141414;color:#fff;border-color:#141414}
+.icon-app{width:48px;height:48px;border-radius:12px;background:var(--ink);color:var(--bg);display:grid;place-items:center}
+</style>
+<section class="band flip" id="guia">
+  <div class="copy reveal">
+    <div class="icon-app"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="5" width="16" height="15" rx="1"/><path d="M4 9h16M8 3v4M16 3v4"/></svg></div>
+    <h2>7 días para reflexionar sobre tu propósito</h2>
+    <p class="stars">GRATIS · PDF · 10 PÁGINAS</p>
+    <p class="soft">Cada día trae una lectura bíblica, una reflexión, preguntas, una acción concreta y espacio para tus notas. Un primer paso sencillo para volver a escuchar lo que Dios dice de tu vida.</p>
+    <div class="row"><a class="btn" href="https://ruta-de-fe-films.proteinacreativa.chatgpt.site/downloads/ruta-de-fe-7-dias.pdf">Descargar la guía</a><a class="link" href="#contacto">Recibir más por correo →</a></div>
+  </div>
+  <div class="art reveal">
+    <div class="phone"><div class="screen">
+      <b>Hola, hoy es tu día 1.</b>
+      <span class="s">Siete días para encontrar el propósito que Dios puso en ti.</span>
+      <div class="day on">Día 1 · Lectura <span>→</span></div>
+      <div class="day">Día 2 · Reflexión <span>○</span></div>
+      <div class="day">Día 3 · Preguntas <span>○</span></div>
+      <div class="day">Día 4 · Acción <span>○</span></div>
+      <div class="day">Día 5 · Notas <span>○</span></div>
+    </div></div>
+  </div>
+</section>
+
+<style>
+.tv{padding:clamp(28px,5vw,64px) max(3vw,12px);border-top:1px solid var(--line)}
+.tvbox{position:relative;max-width:1240px;margin:0 auto;border-radius:22px;overflow:hidden;background:#0b0b0c;color:#f2f2f2;min-height:620px;display:grid;grid-template-rows:auto 1fr auto;isolation:isolate;box-shadow:0 40px 80px -40px rgba(0,0,0,.6)}
+.tvart{position:absolute;inset:0;z-index:-2;transition:opacity .5s}
+.tvart svg{width:100%;height:100%;display:block}
+.tvart img{position:absolute;right:0;top:0;width:82%;height:100%;object-fit:cover;object-position:72% 35%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 35%);mask-image:linear-gradient(90deg,transparent,#000 35%);animation:fadein .6s ease both}
+@keyframes fadein{from{opacity:0;transform:scale(1.03)}}
+.tvbox::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0b0b0c 24%,rgba(11,11,12,.55) 48%,rgba(11,11,12,.05) 66%,rgba(11,11,12,.7) 100%),linear-gradient(0deg,#0b0b0c 0%,transparent 35%),linear-gradient(180deg,rgba(11,11,12,.85),transparent 28%)}
+.tvtop{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px clamp(18px,3vw,36px)}
+.tvtop b{color:#e5383b;font-weight:800;letter-spacing:.04em;font-size:18px}
+.tvtop nav{position:static;background:none;backdrop-filter:none;display:flex;gap:4px;flex-wrap:wrap;font-size:13px}
+.tvtop nav a{padding:6px 12px;border-radius:99px;text-decoration:none;color:#bdbdbd}.tvtop nav a.on{background:#2a2a2a;color:#fff}
+.tvtop .sub{background:#e5383b;color:#fff;border-radius:99px;padding:8px 16px;font-size:13px;font-weight:600;text-decoration:none}
+.tvmain{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:24px;align-items:center;padding:0 clamp(18px,3vw,36px)}
+.feat{max-width:440px;padding-block:20px}
+.serie{display:flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.14em;color:#cfcfcf}
+.serie i{width:14px;height:22px;background:#e5383b;border-radius:2px}
+.feat h2{font:400 clamp(48px,6.4vw,92px)/.9 'Bebas Neue',Outfit,sans-serif;letter-spacing:.01em;margin:14px 0 16px;text-transform:uppercase}
+.feat h2 em{font-style:normal;background:#e5383b;padding:.04em .14em 0;font-size:.62em;vertical-align:.32em;border-radius:3px}
+.meta{display:flex;gap:10px;align-items:center;font-size:13px;color:#bdbdbd;flex-wrap:wrap}
+.meta span{border:1px solid #555;border-radius:4px;padding:1px 7px}
+.feat p.d{font-size:14px;color:#bdbdbd;margin:14px 0 22px;max-width:40ch}
+.tvbtns{display:flex;gap:10px;flex-wrap:wrap}
+.tvbtns a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:99px;font-size:14px;font-weight:600;text-decoration:none}
+.tvbtns .red{background:#e5383b;color:#fff}.tvbtns .ghost{background:#fff;color:#111}
+.bigplay{position:absolute;left:58%;top:50%;transform:translate(-50%,-50%);width:76px;height:76px;border-radius:50%;border:2px solid rgba(255,255,255,.8);display:grid;place-items:center;background:rgba(0,0,0,.25);backdrop-filter:blur(4px);transition:transform .25s}
+.bigplay span{width:52px;height:52px;border-radius:50%;background:#e5383b;display:grid;place-items:center}
+.bigplay:hover{transform:translate(-50%,-50%) scale(1.08)}
+.rail{position:absolute;right:calc(270px + clamp(18px,3vw,36px) + 18px);top:250px;bottom:140px;width:2px;background:#333;border-radius:2px}
+.rail::before{content:"";position:absolute;inset:0 0 70% 0;background:#e5383b;border-radius:2px}
+.rail span{position:absolute;left:10px;top:-6px;white-space:nowrap;font-size:11px;color:#bdbdbd}
+.queue{display:grid;gap:12px;align-content:center;padding-block:12px}
+.queue h3{font-size:13px;font-weight:500;color:#bdbdbd;letter-spacing:.06em}
+.ep{position:relative;display:block;aspect-ratio:16/9;border-radius:12px;overflow:hidden;border:2px solid transparent;cursor:pointer;background:#1a1a1a;padding:0;text-align:left;color:#fff;font:inherit;width:100%}
+.ep svg,.ep img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.ep:hover img{transform:scale(1.05)}
+.ep::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.85),transparent 65%)}
+.ep b{position:absolute;left:12px;bottom:10px;right:44px;z-index:1;font-size:14px;font-weight:600;line-height:1.2}
+.ep .pp{position:absolute;right:10px;bottom:10px;z-index:1;width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.9);display:grid;place-items:center}
+.ep:hover,.ep:focus-visible{border-color:#e5383b;outline:none}
+.ep[aria-current=true]{display:none}
+.tvfoot{display:flex;gap:22px;padding:14px clamp(18px,3vw,36px) 20px;font-size:13px;color:#9a9a9a;border-top:1px solid #222}
+.tvfoot a{text-decoration:none}.tvfoot a.on{color:#fff;border-bottom:2px solid #e5383b;padding-bottom:4px}
+@media(max-width:820px){.rail{display:none}.tvmain{grid-template-columns:1fr}.bigplay{left:auto;right:24px;top:110px;transform:none}.bigplay:hover{transform:scale(1.08)}.tvbox::before{background:linear-gradient(0deg,#0b0b0c 45%,rgba(11,11,12,.3) 75%,rgba(11,11,12,.7))}.queue{grid-template-columns:1fr 1fr}.queue h3{grid-column:1/-1}.feat{padding-top:min(52vw,320px)}.tvart img{width:100%;height:min(60vw,380px);-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}}
+@media(max-width:480px){.queue{grid-template-columns:1fr}.tvtop nav{display:none}}
+</style>
+<section class="tv" id="videos">
+  <div class="tvbox">
+    <div class="tvart" id="tvart" aria-hidden="true"></div>
+    <div class="tvtop">
+      <b>RUTA DE FE</b>
+      <nav aria-label="Videos"><a class="on" href="#videos">Historias</a><a href="https://www.youtube.com/@Rutadefe_stories/shorts">Shorts</a><a href="https://www.youtube.com/@Rutadefe_stories/videos">Todos</a></nav>
+      <a class="sub" href="https://www.youtube.com/@Rutadefe_stories?sub_confirmation=1">Suscribirme</a>
+    </div>
+    <div class="tvmain">
+      <div class="feat">
+        <div class="serie"><i></i>HISTORIAS BÍBLICAS</div>
+        <h2 id="ft"></h2>
+        <div class="meta"><span id="fr"></span><span>Español</span><span id="fn"></span></div>
+        <p class="d" id="fd"></p>
+        <div class="tvbtns"><a class="red" id="fl" href="#">▶ Ver ahora</a><a class="ghost" href="https://www.youtube.com/@Rutadefe_stories">Ver el canal</a></div>
+      </div>
+      <a class="bigplay" id="fp" href="#" aria-label="Reproducir en YouTube"><span><svg width="18" height="18" viewBox="0 0 20 20"><path d="M6 3l11 7-11 7z" fill="#fff"/></svg></span></a>
+      <span class="rail" aria-hidden="true"></span>
+      <div class="queue" id="queue"><h3>A CONTINUACIÓN</h3></div>
+    </div>
+    <div class="tvfoot"><a class="on" href="#videos">Episodios</a><a href="https://www.youtube.com/@Rutadefe_stories/videos">Todos los videos ↗</a><a href="#libro">El libro</a></div>
+  </div>
+</section>
+<style>
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:40px;padding-block:90px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:first-of-type{border-top:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:18px 0;font-weight:500;font-size:15px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-weight:300;font-size:20px;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq details p{padding:0 0 18px;color:var(--soft);font-size:14px}
+@media(max-width:760px){.faq{grid-template-columns:1fr;gap:20px;padding-block:64px}}
+</style>
+<section class="wrap faq reveal" id="preguntas">
+  <h2>Preguntas antes de elegir</h2>
+  <div>
+    <details><summary>¿Es un libro físico?</summary><p>No. Es un PDF digital que puedes leer en cualquier dispositivo o imprimir.</p></details>
+    <details><summary>¿En qué se diferencia de la guía gratuita?</summary><p>La guía de 7 días es un recurso aparte. El libro tiene 57 páginas y 9 capítulos, y cuesta 3 US$.</p></details>
+    <details><summary>¿La entrega es automática?</summary><p data-mode="auto" hidden>Sí. En cuanto se confirma el pago, el PDF llega al correo que escribiste al pagar.</p><p data-mode="manual">Por ahora no. Lo envío a tu correo después de verificar el pago.</p></details>
+    <details><summary>¿Puedo leer una parte antes de comprar?</summary><p>Sí. La muestra gratuita incluye 5 páginas y el índice.</p></details>
+  </div>
+</section>
+
+<style>
+.news{background:var(--bg);border-top:1px solid var(--line)}
+.news .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;padding-block:80px;align-items:end}
+form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+label{display:grid;gap:4px;font-size:12px;font-weight:500;color:var(--soft)}
+input[type=text],input[type=email]{font:400 16px Outfit,sans-serif;border:0;border-bottom:1px solid var(--ink);background:transparent;color:var(--ink);padding:10px 0;border-radius:0;min-height:44px}
+input:focus{outline:none;border-bottom-width:2px}
+.opts{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;border:0;padding:0;margin:0}
+.opts legend{font-size:12px;font-weight:500;color:var(--soft);margin-bottom:8px}
+.opts label{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border:1px solid var(--line);border-radius:99px;color:var(--ink);font-size:13px;cursor:pointer;background:var(--bg)}
+.opts input{accent-color:var(--ink)}
+form .btn{grid-column:1/-1;justify-self:start}
+#ok{grid-column:1/-1;display:none;font-size:14px}
+@media(max-width:760px){.news .wrap{grid-template-columns:1fr;gap:28px;padding-block:60px}form{grid-template-columns:1fr}}
+</style>
+<section class="news" id="contacto"><div class="wrap reveal">
+  <div>
+    <h2>Recibe cada historia nueva en tu correo.</h2>
+    <p class="soft" style="margin-top:12px">Historias, reflexiones y publicaciones sobre el propósito. Sin cuenta ni contraseña; te das de baja respondiendo a cualquier correo.</p>
+  </div>
+  <form id="f">
+    <label>Nombre<input type="text" id="n" required autocomplete="given-name"></label>
+    <label>Correo<input type="email" id="e" required autocomplete="email"></label>
+    <fieldset class="opts"><legend>Me interesa</legend>
+      <label><input type="radio" name="i" value="Videos" checked> Videos</label>
+      <label><input type="radio" name="i" value="Libro PDF"> Libro PDF</label>
+      <label><input type="radio" name="i" value="Ambos"> Ambos</label>
+    </fieldset>
+    <button class="btn" type="submit">Quiero unirme</button>
+    <p id="ok" role="status"></p>
+  </form>
+</div></section>
+
+<style>
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;padding-block:32px;font-size:13px}
+footer a{text-decoration:none}footer a:hover{text-decoration:underline}
+</style>
+<footer><div class="wrap">
+  <span><b class="logo">rutadefe.</b> <span class="soft">Historias, fe y propósito.</span></span>
+  <span class="soft"><a href="https://www.youtube.com/@Rutadefe_stories">YouTube</a> — <a href="https://www.instagram.com/rutadefe_stories/">Instagram</a> — <a href="https://www.tiktok.com/@rutadefe_stories">TikTok</a> — <a href="https://es.pinterest.com/UnaRutadefeHaciaDios_/">Pinterest</a></span>
+</div></footer>
+
+<script>
+{
+  /* Pega aquí el enlace de tu producto en Payhip (entrega automática). Vacío = pago manual por PayPal. */
+  const CHECKOUT='';
+  if(CHECKOUT){
+    document.querySelectorAll('[data-buy]').forEach(a=>a.href=CHECKOUT);
+    document.querySelectorAll('[data-mode]').forEach(el=>el.hidden=el.dataset.mode!=='auto');
+  }
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.15});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  const f=document.getElementById('f'),ok=document.getElementById('ok');
+  f.addEventListener('submit',ev=>{
+    ev.preventDefault();
+    const n=document.getElementById('n').value.trim(),e=document.getElementById('e').value.trim(),i=f.querySelector('input[name=i]:checked').value;
+    ok.textContent='Gracias, '+n+'. Se abrirá tu correo para confirmar. Si no se abre, escribe a eduardotrab59@gmail.com.';
+    ok.style.display='block';
+    location.href='mailto:eduardotrab59@gmail.com?subject='+encodeURIComponent('Quiero unirme a Ruta de Fe')+'&body='+encodeURIComponent('Nombre: '+n+'\nCorreo: '+e+'\nMe interesa: '+i);
+  });
+  /* Videos: el primero es el destacado; al tocar otro de la lista pasa a ser el principal. */
+  const art={
+    cueva:'<svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice"><defs><radialGradient id="cl" cx="72%" cy="42%" r="40%"><stop offset="0" stop-color="#f4e6c8"/><stop offset=".35" stop-color="#8a6a3c"/><stop offset="1" stop-color="#0b0b0c"/></radialGradient></defs><rect width="800" height="450" fill="#0b0b0c"/><g transform="translate(-140 0)"><path d="M380 450 C390 250 470 90 580 80 C700 70 790 200 800 260 L800 450Z" fill="url(#cl)"/><path d="M0 0H800V120C720 40 600 10 520 60 C430 120 400 260 400 450H0Z" fill="#141210"/><g fill="#0b0b0c"><circle cx="600" cy="300" r="13"/><path d="M588 312h24l8 70h-12l-8-40-8 40h-12z"/></g><path d="M560 382h90" stroke="#3a2e1e" stroke-width="3"/></g></svg>',
+    jardin:'<svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="gs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b3b3b"/><stop offset="1" stop-color="#0b0b0c"/></linearGradient></defs><rect width="800" height="450" fill="url(#gs)"/><circle cx="640" cy="110" r="60" fill="#d9d9d9" opacity=".25"/><g fill="#050505"><path d="M560 450V250h22v200z"/><circle cx="571" cy="200" r="90"/><circle cx="500" cy="230" r="60"/><circle cx="650" cy="225" r="65"/><circle cx="470" cy="330" r="16"/><path d="M458 344h24l6 106h-36z"/></g><circle cx="610" cy="240" r="9" fill="#e5383b"/></svg>',
+    eden:'<svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice"><defs><radialGradient id="ed" cx="70%" cy="35%" r="60%"><stop offset="0" stop-color="#cfcfcf"/><stop offset=".5" stop-color="#3a3a3a"/><stop offset="1" stop-color="#0b0b0c"/></radialGradient></defs><rect width="800" height="450" fill="url(#ed)"/><g fill="#060606"><path d="M0 380 C200 330 400 360 800 320 V450H0Z"/><path d="M600 330 V200 h16 V330z"/><circle cx="608" cy="170" r="70"/><circle cx="540" cy="295" r="14"/><path d="M528 309h24l10 40h-44z"/><circle cx="672" cy="292" r="14"/><path d="M660 306h24l10 40h-44z"/></g><circle cx="590" cy="190" r="8" fill="#e5383b"/></svg>',
+    juego:'<svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice"><rect width="800" height="450" fill="#161616"/><g font-family="Outfit,sans-serif" font-weight="700" font-size="70" text-anchor="middle"><rect x="250" y="160" width="90" height="110" rx="14" fill="#fff"/><text x="295" y="240" fill="#111">F</text><rect x="355" y="160" width="90" height="110" rx="14" fill="#e5383b"/><text x="400" y="240" fill="#fff">E</text><rect x="460" y="160" width="90" height="110" rx="14" fill="#fff" opacity=".4"/></g></svg>'
+  };
+  const vids=[
+    {id:'RDWzbMDOSn0',t:'El secreto de <em>David</em>',q:'El secreto de David que pocos conocen',r:'Salmo 57',n:'Nuevo',d:'David escribe el Salmo 57 mientras huye de Saúl, escondido en una cueva. Alabanza en medio del miedo y una oración para tus días difíciles.',a:'cueva',img:'v-david.webp'},
+    {id:'eWTXyt4nGK8',t:'¿Dónde <em>estás</em>?',q:'Adán: ¿dónde estás?',r:'Génesis 1–3',n:'Historia completa',d:'El propósito de Adán en el Edén, las consecuencias de su desobediencia y por qué sintió vergüenza y se escondió de Dios.',a:'jardin',img:'v-adan.webp'},
+    {id:'VNRZdtcnaIQ',t:'¿Para qué fue <em>creada</em>?',q:'Eva: ¿para qué fue creada?',r:'Génesis 2–4',n:'Historia completa',d:'La creación de Eva a imagen de Dios, su papel junto a Adán, la serpiente y el fruto, y su vida fuera del Edén con Caín, Abel y Set.',a:'eden',img:'v-eva.webp'}
+  ];
+  const url=v=>'https://www.youtube.com/watch?v='+v.id;
+  const q=document.getElementById('queue'),$=id=>document.getElementById(id);
+  vids.forEach((v,i)=>{const b=document.createElement('button');b.className='ep';b.type='button';b.dataset.i=i;b.innerHTML='<img src="'+v.img.replace('v-','t-')+'" alt="" loading="lazy"><b></b><span class="pp"><svg width="10" height="10" viewBox="0 0 20 20"><path d="M6 3l11 7-11 7z" fill="#111"/></svg></span>';b.querySelector('b').textContent=v.q;b.addEventListener('click',()=>feature(i));q.appendChild(b)});
+  function feature(i){const v=vids[i];$('tvart').innerHTML='<img src="'+v.img+'" alt="">';$('ft').innerHTML=v.t;$('fr').textContent=v.r;$('fn').textContent=v.n;$('fd').textContent=v.d;$('fl').href=url(v);$('fp').href=url(v);q.querySelectorAll('button.ep').forEach(b=>b.setAttribute('aria-current',b.dataset.i==i))}
+  feature(1);
+  document.querySelectorAll('[data-pending-game]').forEach(a=>a.addEventListener('click',ev=>{ev.preventDefault();const b=a.querySelector('b');if(b)b.textContent='Juego: enlace pendiente'}));
+  document.querySelectorAll('[data-pending]').forEach(a=>a.addEventListener('click',ev=>{ev.preventDefault();a.querySelector('.go').textContent='Pendiente'}));
+}
+</script>
+</body>
+</html>
