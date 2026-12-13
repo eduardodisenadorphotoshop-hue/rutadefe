@@ -52,7 +52,7 @@ nav ul a{text-decoration:none}nav ul a:hover{opacity:.55}
 </style>
 <nav><div class="wrap">
   <a class="logo" href="#inicio">rutadefe.</a>
-  <ul><li><a href="#libro">Libro</a></li><li class="x"><a href="#guia">Guía</a></li><li><a href="#videos">Videos</a></li><li class="x"><a href="#juego">Juego</a></li><li><a href="#contacto">Contacto</a></li></ul>
+  <ul><li><a href="#libro">Libro</a></li><li class="x"><a href="#guia">Guía</a></li><li><a href="#videos">Videos</a></li><li><a href="#juego">Juego</a></li><li><a href="#contacto">Contacto</a></li></ul>
 </div></nav>
 
 <style>
@@ -248,27 +248,42 @@ nav ul a{text-decoration:none}nav ul a:hover{opacity:.55}
   </div>
 </section>
 <style>
-.game{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(64px,9vw,110px);border-top:1px solid var(--line)}
-.game .langs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 26px;padding:0;list-style:none}
-.game .langs li{padding:6px 14px;border:1px solid var(--line);border-radius:99px;font-size:13px}
-.game .steps{display:grid;gap:10px;margin:0 0 28px;padding:0;list-style:none;counter-reset:s}
-.game .steps li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start;font-size:15px;color:var(--soft)}
-.game .steps li::before{counter-increment:s;content:counter(s);width:28px;height:28px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-size:13px;font-weight:500}
-.gphone{justify-self:center;width:min(360px,100%);aspect-ratio:9/17;background:#111;border-radius:40px;padding:10px;box-shadow:0 40px 60px -25px rgba(0,0,0,.45),inset 0 0 0 2px #333}
-.gphone iframe{width:100%;height:100%;border:0;border-radius:30px;background:#000;display:block}
-@media(max-width:760px){.game{grid-template-columns:1fr}.gphone{order:-1;width:min(340px,100%)}}
+.game{background:#10281c;color:#f3ece0}
+.game .in{max-width:1080px;margin:0 auto;padding:clamp(64px,9vw,110px) max(5vw,20px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.game h2{color:#f3ece0}
+.game .kick{font-size:12px;letter-spacing:.2em;opacity:.7;margin:0 0 10px}
+.game p.d{opacity:.85;margin:14px 0 0;max-width:46ch}
+.game .langs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 28px;padding:0;list-style:none}
+.game .langs li{padding:6px 14px;border:1px solid rgba(243,236,224,.3);border-radius:99px;font-size:13px}
+.game .play{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 30px;border-radius:999px;background:#f0a24a;color:#1b1408;font-weight:700;font-size:16px;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.game .play:hover{transform:translateY(-2px);box-shadow:0 14px 28px -12px rgba(240,162,74,.7)}
+.game .more{display:block;margin-top:18px;color:#f3ece0;opacity:.8;font-size:14px}
+.gcover{display:block;justify-self:center;width:min(340px,100%);text-decoration:none;border-radius:28px;border:6px solid #f3ece0;overflow:hidden;box-shadow:0 40px 70px -30px rgba(0,0,0,.7);transition:transform .3s}
+.gcover:hover{transform:translateY(-4px) rotate(-.5deg)}
+.gcover img{display:block;width:100%;height:auto}
+.gcover .ph{aspect-ratio:4/5;background:radial-gradient(circle at 50% 30%,#1d4a33,#10281c 70%);display:grid;place-items:center;align-content:center;gap:22px;padding:24px}
+.gcover .tiles{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.gcover .tiles span{width:clamp(40px,7vw,56px);aspect-ratio:1;border-radius:12px;background:#f3ece0;color:#10281c;display:grid;place-items:center;font:700 clamp(20px,3.4vw,28px) Outfit,sans-serif;box-shadow:0 6px 0 #c9bfa9}
+.gcover .tiles span.a{background:#f0a24a;color:#1b1408;box-shadow:0 6px 0 #b8762f}
+.gcover .ttl{font:700 clamp(26px,4vw,38px)/1 Outfit,sans-serif;color:#f3ece0;letter-spacing:-.02em;text-align:center}
+@media(max-width:760px){.game .in{grid-template-columns:1fr}.gcover{order:-1}}
 </style>
-<section class="wrap game reveal" id="juego">
-  <div>
-    <p class="stars">GRATIS · SIN DESCARGAS</p>
-    <h2 style="margin-top:10px">Juega Palabra Viva</h2>
-    <p class="soft" style="margin-top:14px">Une las letras y completa el versículo. Un juego bíblico de palabras para aprender la Escritura jugando, solo o en familia.</p>
-    <ul class="langs"><li>Español</li><li>Português</li><li>English</li></ul>
-    <ol class="steps"><li>Desliza el dedo sobre las letras para formar palabras.</li><li>Completa el versículo de cada nivel.</li><li>Avanza y descubre nuevos pasajes.</li></ol>
-    <div class="row"><a class="btn" href="https://playgama.ai/play/osucim5ha3he3y" target="_blank" rel="noopener">▶ Jugar a pantalla completa</a><a class="link" href="#libro">¿Quieres profundizar? Lee el libro →</a></div>
+<section class="game" id="juego">
+  <div class="in">
+    <div>
+      <p class="kick">GRATIS · SIN DESCARGAS</p>
+      <h2>Juega Palabra Viva</h2>
+      <p class="d">Une las letras y completa el versículo. Un juego bíblico de palabras para aprender la Escritura jugando, solo o en familia.</p>
+      <ul class="langs"><li>Español</li><li>Português</li><li>English</li></ul>
+      <a class="play" href="https://playgama.ai/play/osucim5ha3he3y" target="_blank" rel="noopener">▶ Jugar ahora</a>
+      <a class="more" href="#libro">¿Quieres profundizar? Lee el libro →</a>
+    </div>
+    <a class="gcover" href="https://playgama.ai/play/osucim5ha3he3y" target="_blank" rel="noopener" aria-label="Jugar Palabra Viva">
+      <img src="PalabraViva-portada.png" alt="Pantalla del juego Palabra Viva: completa el versículo uniendo letras" width="720" height="1280" loading="lazy">
+    </a>
   </div>
-  <div class="gphone"><iframe src="https://playgama.ai/play/osucim5ha3he3y" allow="autoplay; fullscreen" allowfullscreen loading="lazy" title="Juego Palabra Viva"></iframe></div>
 </section>
+
 
 <style>
 .faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:40px;padding-block:90px}
