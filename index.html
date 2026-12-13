@@ -52,7 +52,7 @@ nav ul a{text-decoration:none}nav ul a:hover{opacity:.55}
 </style>
 <nav><div class="wrap">
   <a class="logo" href="#inicio">rutadefe.</a>
-  <ul><li><a href="#libro">Libro</a></li><li class="x"><a href="#guia">Guía</a></li><li><a href="#videos">Videos</a></li><li><a href="#contacto">Contacto</a></li></ul>
+  <ul><li><a href="#libro">Libro</a></li><li class="x"><a href="#guia">Guía</a></li><li><a href="#videos">Videos</a></li><li class="x"><a href="#juego">Juego</a></li><li><a href="#contacto">Contacto</a></li></ul>
 </div></nav>
 
 <style>
@@ -85,7 +85,7 @@ nav ul a{text-decoration:none}nav ul a:hover{opacity:.55}
   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h7a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4zM20 4h-5a2 2 0 0 0-2 2"/><path d="M20 4v14h-7"/></svg><h3>Libro digital</h3><p>El mapa de la fe inquebrantable: 9 capítulos y 57 páginas.</p></div>
   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="5" width="16" height="15" rx="1"/><path d="M4 9h16M8 3v4M16 3v4"/></svg><h3>Guía de 7 días</h3><p>Lecturas, preguntas y acciones diarias. Gratis en PDF.</p></div>
   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="13" rx="2"/><path d="M10 9l5 2.5-5 2.5z" fill="currentColor"/></svg><h3>Historias en video</h3><p>Relatos bíblicos narrados en YouTube, TikTok e Instagram.</p></div>
-  <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="7" width="18" height="11" rx="3"/><path d="M8 11v3M6.5 12.5h3M15 12h.01M17 14h.01"/></svg><h3>Juego Palabra Viva</h3><p>Un juego bíblico de palabras para aprender jugando.</p></div>
+  <a href="#juego" style="text-decoration:none"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="7" width="18" height="11" rx="3"/><path d="M8 11v3M6.5 12.5h3M15 12h.01M17 14h.01"/></svg><h3>Juego Palabra Viva</h3><p>Une las letras y completa el versículo. Gratis.</p></a>
 </section>
 
 <style>
@@ -247,6 +247,29 @@ nav ul a{text-decoration:none}nav ul a:hover{opacity:.55}
     <div class="tvfoot"><a class="on" href="#videos">Episodios</a><a href="https://www.youtube.com/@Rutadefe_stories/videos">Todos los videos ↗</a><a href="#libro">El libro</a></div>
   </div>
 </section>
+<style>
+.game{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(64px,9vw,110px);border-top:1px solid var(--line)}
+.game .langs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 26px;padding:0;list-style:none}
+.game .langs li{padding:6px 14px;border:1px solid var(--line);border-radius:99px;font-size:13px}
+.game .steps{display:grid;gap:10px;margin:0 0 28px;padding:0;list-style:none;counter-reset:s}
+.game .steps li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start;font-size:15px;color:var(--soft)}
+.game .steps li::before{counter-increment:s;content:counter(s);width:28px;height:28px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-size:13px;font-weight:500}
+.gphone{justify-self:center;width:min(360px,100%);aspect-ratio:9/17;background:#111;border-radius:40px;padding:10px;box-shadow:0 40px 60px -25px rgba(0,0,0,.45),inset 0 0 0 2px #333}
+.gphone iframe{width:100%;height:100%;border:0;border-radius:30px;background:#000;display:block}
+@media(max-width:760px){.game{grid-template-columns:1fr}.gphone{order:-1;width:min(340px,100%)}}
+</style>
+<section class="wrap game reveal" id="juego">
+  <div>
+    <p class="stars">GRATIS · SIN DESCARGAS</p>
+    <h2 style="margin-top:10px">Juega Palabra Viva</h2>
+    <p class="soft" style="margin-top:14px">Une las letras y completa el versículo. Un juego bíblico de palabras para aprender la Escritura jugando, solo o en familia.</p>
+    <ul class="langs"><li>Español</li><li>Português</li><li>English</li></ul>
+    <ol class="steps"><li>Desliza el dedo sobre las letras para formar palabras.</li><li>Completa el versículo de cada nivel.</li><li>Avanza y descubre nuevos pasajes.</li></ol>
+    <div class="row"><a class="btn" href="https://playgama.ai/play/osucim5ha3he3y" target="_blank" rel="noopener">▶ Jugar a pantalla completa</a><a class="link" href="#libro">¿Quieres profundizar? Lee el libro →</a></div>
+  </div>
+  <div class="gphone"><iframe src="https://playgama.ai/play/osucim5ha3he3y" allow="autoplay; fullscreen" allowfullscreen loading="lazy" title="Juego Palabra Viva"></iframe></div>
+</section>
+
 <style>
 .faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:40px;padding-block:90px}
 .faq details{border-bottom:1px solid var(--line)}
